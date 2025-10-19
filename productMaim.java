@@ -1,0 +1,18 @@
+public class productMaim {
+    public static void main(String[] args) {
+        // Create two products
+        product p1 = new product(1, "Laptop", 500.0, 10.0);
+        product p2 = new product(2, "Phone", 300.0, 5.0);
+
+        // calculations in one line
+        cal(p1);
+        cal(p2);
+    }
+    public static void  cal(product products){
+        double  oroginal= products.getPrice();
+        double afterDiscount=products.priceAfterDiscount();
+        double finalWithVAT=products.finalPrice();
+
+        System.out.println(products.getName() + " original : " + oroginal + " after discount: " + afterDiscount + " final with VAT: " + finalWithVAT);
+    }
+}
