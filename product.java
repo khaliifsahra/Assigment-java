@@ -40,8 +40,10 @@ public  class product {
 
     public double finalPrice() {
         double priceAfterDiscount = priceAfterDiscount();
-        double vatAmount = priceAfterDiscount * 5.0/100.0;
-        return priceAfterDiscount + vatAmount;
+//        waxa isticmalaa 15  vAT saa u helo output kaga lkn hadaa 5% ku xisaatiyo mahelayo  VAT output
+//        double vatAmount = priceAfterDiscount * 5.0/100.0;
+         double vatAmount = priceAfterDiscount * 5.0/100;
+         return priceAfterDiscount + vatAmount;
     }
 
 
